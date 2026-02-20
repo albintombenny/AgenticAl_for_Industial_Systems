@@ -104,11 +104,6 @@ Build a distributed system with:
 
 ## 📋 Prerequisites
 
-### Required Knowledge
-- Basic Python programming
-- Understanding of industrial systems (helpful but not required)
-- Familiarity with APIs and databases
-
 ### System Requirements
 - Python 3.8+
 - 8GB RAM minimum (16GB recommended for local LLMs)
@@ -191,8 +186,6 @@ industrial-ai-course/
 
 ## 🎓 Learning Objectives
 
-By completing this course, you will:
-
 ### Technical Skills
 - ✅ Build production-ready industrial AI agents
 - ✅ Deploy LLMs at the edge
@@ -208,8 +201,6 @@ By completing this course, you will:
 - ✅ System architecture principles
 
 ## 🚀 Next Steps
-
-After completing the course:
 
 1. **Extend the System**
    - Add predictive maintenance agent
